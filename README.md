@@ -40,7 +40,10 @@ Este material está licenciado sob a [Creative Commons Atribuição 4.0 Internac
 **Como dar o crédito:** "Material adaptado de Agile Coach Toolkit, de Bruno Novaes (github.com/brunonovaesgit/agile-coach-toolkit), licenciado sob CC BY 4.0."
 
 ## Autor
-Bruno Novaes, Agile Coach.
+Bruno Novaes, Squad Lead e Delivery Lead.
+
+Liderança de times de tecnologia, engenharia de software e IA aplicada, agentes de IA, gestão de projetos, Scrum, Kanban e SAFe, banco digital e antifraude.
+
 Medium: [@brunonovaesbr](https://medium.com/@brunonovaesbr)
 
 ---
@@ -76,4 +79,6 @@ This material is licensed under [Creative Commons Attribution 4.0 International 
 **How to credit:** "Adapted from Agile Coach Toolkit by Bruno Novaes (github.com/brunonovaesgit/agile-coach-toolkit), licensed under CC BY 4.0."
 
 ## Author
-Bruno Novaes, Agile Coach.
+Bruno Novaes, Squad Lead and Delivery Lead.
+
+Technology team leadership, software engineering and applied AI, AI agents, project management, Scrum, Kanban and SAFe, digital banking and fraud prevention.
