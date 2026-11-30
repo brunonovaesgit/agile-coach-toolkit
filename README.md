@@ -26,7 +26,7 @@ ac-02-.../
 |---|--------|-------|--------|
 | 1 | O trabalho do Agile Coach | [`ac-01-trabalho-do-coach`](ac-01-trabalho-do-coach) | Disponível |
 | 2 | Por que transformações ágeis fracassam | [`ac-02-por-que-transformacoes-fracassam`](ac-02-por-que-transformacoes-fracassam) | Disponível |
-| 3 | Desenho organizacional | `ac-03-desenho-organizacional` | Em breve |
+| 3 | Desenhar a transformação | [`ac-03-desenhar-a-transformacao`](ac-03-desenhar-a-transformacao) | Disponível |
 | 4 | Hypercare depois da mudança | `ac-04-hypercare` | Em breve |
 | 5 | Quem coordena os coaches? | `ac-05-area-de-agilidade` | Em breve |
 | 6 | Agilidade em ambiente regulado | `ac-06-ambiente-regulado` | Em breve |
@@ -62,7 +62,7 @@ Each tool accompanies an article in the **Agile Coach in Practice** series, publ
 |---|---------|--------|--------|
 | 1 | The Agile Coach's Work | [`ac-01-trabalho-do-coach`](ac-01-trabalho-do-coach) | Available |
 | 2 | Why Agile Transformations Fail | [`ac-02-por-que-transformacoes-fracassam`](ac-02-por-que-transformacoes-fracassam) | Available |
-| 3 | Organizational Design | `ac-03-desenho-organizacional` | Coming soon |
+| 3 | Designing the Transformation | [`ac-03-desenhar-a-transformacao`](ac-03-desenhar-a-transformacao) | Available |
 | 4 | Hypercare After the Change | `ac-04-hypercare` | Coming soon |
 | 5 | Who Coaches the Coaches? | `ac-05-area-de-agilidade` | Coming soon |
 | 6 | Agility in Regulated Environments | `ac-06-ambiente-regulado` | Coming soon |
