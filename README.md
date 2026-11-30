@@ -27,7 +27,7 @@ ac-02-.../
 | 1 | O trabalho do Agile Coach | [`ac-01-trabalho-do-coach`](ac-01-trabalho-do-coach) | Disponível |
 | 2 | Por que transformações ágeis fracassam | [`ac-02-por-que-transformacoes-fracassam`](ac-02-por-que-transformacoes-fracassam) | Disponível |
 | 3 | Desenhar a transformação | [`ac-03-desenhar-a-transformacao`](ac-03-desenhar-a-transformacao) | Disponível |
-| 4 | Hypercare depois da mudança | `ac-04-hypercare` | Em breve |
+| 4 | Hypercare: os primeiros dias depois da mudança | [`ac-04-hypercare`](ac-04-hypercare) | Disponível |
 | 5 | Quem coordena os coaches? | `ac-05-area-de-agilidade` | Em breve |
 | 6 | Agilidade em ambiente regulado | `ac-06-ambiente-regulado` | Em breve |
 | 7 | Coaching executivo | `ac-07-coaching-executivo` | Em breve |
@@ -40,10 +40,7 @@ Este material está licenciado sob a [Creative Commons Atribuição 4.0 Internac
 **Como dar o crédito:** "Material adaptado de Agile Coach Toolkit, de Bruno Novaes (github.com/brunonovaesgit/agile-coach-toolkit), licenciado sob CC BY 4.0."
 
 ## Autor
-Bruno Novaes, Squad Lead e Delivery Lead.
-
-Liderança de times de tecnologia, engenharia de software e IA aplicada, agentes de IA, gestão de projetos, Scrum, Kanban e SAFe, banco digital e antifraude.
-
+Bruno Novaes, Agile Coach.
 Medium: [@brunonovaesbr](https://medium.com/@brunonovaesbr)
 
 ---
@@ -66,7 +63,7 @@ Each tool accompanies an article in the **Agile Coach in Practice** series, publ
 | 1 | The Agile Coach's Work | [`ac-01-trabalho-do-coach`](ac-01-trabalho-do-coach) | Available |
 | 2 | Why Agile Transformations Fail | [`ac-02-por-que-transformacoes-fracassam`](ac-02-por-que-transformacoes-fracassam) | Available |
 | 3 | Designing the Transformation | [`ac-03-desenhar-a-transformacao`](ac-03-desenhar-a-transformacao) | Available |
-| 4 | Hypercare After the Change | `ac-04-hypercare` | Coming soon |
+| 4 | Hypercare: The First Days After the Change | [`ac-04-hypercare`](ac-04-hypercare) | Available |
 | 5 | Who Coaches the Coaches? | `ac-05-area-de-agilidade` | Coming soon |
 | 6 | Agility in Regulated Environments | `ac-06-ambiente-regulado` | Coming soon |
 | 7 | Executive Coaching | `ac-07-coaching-executivo` | Coming soon |
@@ -79,6 +76,4 @@ This material is licensed under [Creative Commons Attribution 4.0 International 
 **How to credit:** "Adapted from Agile Coach Toolkit by Bruno Novaes (github.com/brunonovaesgit/agile-coach-toolkit), licensed under CC BY 4.0."
 
 ## Author
-Bruno Novaes, Squad Lead and Delivery Lead.
-
-Technology team leadership, software engineering and applied AI, AI agents, project management, Scrum, Kanban and SAFe, digital banking and fraud prevention.
+Bruno Novaes, Agile Coach.
