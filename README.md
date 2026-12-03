@@ -28,8 +28,8 @@ ac-02-.../
 | 2 | Por que transformações ágeis fracassam | [`ac-02-por-que-transformacoes-fracassam`](ac-02-por-que-transformacoes-fracassam) | Disponível |
 | 3 | Desenhar a transformação | [`ac-03-desenhar-a-transformacao`](ac-03-desenhar-a-transformacao) | Disponível |
 | 4 | Hypercare: os primeiros dias depois da mudança | [`ac-04-hypercare`](ac-04-hypercare) | Disponível |
-| 5 | Quem coordena os coaches? | `ac-05-area-de-agilidade` | Em breve |
-| 6 | Agilidade em ambiente regulado | `ac-06-ambiente-regulado` | Em breve |
+| 5 | Quem coordena os coaches? | [`ac-05-area-de-agilidade`](ac-05-area-de-agilidade) | Disponível |
+| 6 | Agilidade em ambiente regulado | [`ac-06-ambiente-regulado`](ac-06-ambiente-regulado) | Disponível |
 | 7 | Coaching executivo | `ac-07-coaching-executivo` | Em breve |
 | 8 | Medir a transformação pelo resultado do negócio | `ac-08-metricas-de-resultado` | Em breve |
 | 9 | O coach e a IA | `ac-09-coach-e-ia` | Em breve |
@@ -64,8 +64,8 @@ Each tool accompanies an article in the **Agile Coach in Practice** series, publ
 | 2 | Why Agile Transformations Fail | [`ac-02-por-que-transformacoes-fracassam`](ac-02-por-que-transformacoes-fracassam) | Available |
 | 3 | Designing the Transformation | [`ac-03-desenhar-a-transformacao`](ac-03-desenhar-a-transformacao) | Available |
 | 4 | Hypercare: The First Days After the Change | [`ac-04-hypercare`](ac-04-hypercare) | Available |
-| 5 | Who Coaches the Coaches? | `ac-05-area-de-agilidade` | Coming soon |
-| 6 | Agility in Regulated Environments | `ac-06-ambiente-regulado` | Coming soon |
+| 5 | Who Coaches the Coaches? | [`ac-05-area-de-agilidade`](ac-05-area-de-agilidade) | Available |
+| 6 | Agility in Regulated Environments | [`ac-06-ambiente-regulado`](ac-06-ambiente-regulado) | Available |
 | 7 | Executive Coaching | `ac-07-coaching-executivo` | Coming soon |
 | 8 | Measuring the Transformation by Business Outcomes | `ac-08-metricas-de-resultado` | Coming soon |
 | 9 | The Coach and AI | `ac-09-coach-e-ia` | Coming soon |
