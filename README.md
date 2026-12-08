@@ -30,8 +30,8 @@ ac-02-.../
 | 4 | Hypercare: os primeiros dias depois da mudança | [`ac-04-hypercare`](ac-04-hypercare) | Disponível |
 | 5 | Quem coordena os coaches? | [`ac-05-area-de-agilidade`](ac-05-area-de-agilidade) | Disponível |
 | 6 | Agilidade em ambiente regulado | [`ac-06-ambiente-regulado`](ac-06-ambiente-regulado) | Disponível |
-| 7 | Coaching executivo | `ac-07-coaching-executivo` | Em breve |
-| 8 | Medir a transformação pelo resultado do negócio | `ac-08-metricas-de-resultado` | Em breve |
+| 7 | Coaching executivo | [`ac-07-coaching-executivo`](ac-07-coaching-executivo) | Disponível |
+| 8 | Medir a transformação pelo resultado do negócio | [`ac-08-metricas-de-resultado`](ac-08-metricas-de-resultado) | Disponível |
 | 9 | O coach e a IA | `ac-09-coach-e-ia` | Em breve |
 
 ## Licença
@@ -66,8 +66,8 @@ Each tool accompanies an article in the **Agile Coach in Practice** series, publ
 | 4 | Hypercare: The First Days After the Change | [`ac-04-hypercare`](ac-04-hypercare) | Available |
 | 5 | Who Coaches the Coaches? | [`ac-05-area-de-agilidade`](ac-05-area-de-agilidade) | Available |
 | 6 | Agility in Regulated Environments | [`ac-06-ambiente-regulado`](ac-06-ambiente-regulado) | Available |
-| 7 | Executive Coaching | `ac-07-coaching-executivo` | Coming soon |
-| 8 | Measuring the Transformation by Business Outcomes | `ac-08-metricas-de-resultado` | Coming soon |
+| 7 | Executive Coaching | [`ac-07-coaching-executivo`](ac-07-coaching-executivo) | Available |
+| 8 | Measuring the Transformation by Business Outcomes | [`ac-08-metricas-de-resultado`](ac-08-metricas-de-resultado) | Available |
 | 9 | The Coach and AI | `ac-09-coach-e-ia` | Coming soon |
 
 ## License
