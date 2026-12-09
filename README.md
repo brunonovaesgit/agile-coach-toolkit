@@ -32,7 +32,7 @@ ac-02-.../
 | 6 | Agilidade em ambiente regulado | [`ac-06-ambiente-regulado`](ac-06-ambiente-regulado) | Disponível |
 | 7 | Coaching executivo | [`ac-07-coaching-executivo`](ac-07-coaching-executivo) | Disponível |
 | 8 | Medir a transformação pelo resultado do negócio | [`ac-08-metricas-de-resultado`](ac-08-metricas-de-resultado) | Disponível |
-| 9 | O coach e a IA | `ac-09-coach-e-ia` | Em breve |
+| 9 | O coach e a IA | [`ac-09-coach-e-ia`](ac-09-coach-e-ia) | Disponível |
 
 ## Licença
 Este material está licenciado sob a [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Você pode usar, adaptar e compartilhar, inclusive em trabalhos pagos, desde que dê o crédito.
@@ -68,7 +68,7 @@ Each tool accompanies an article in the **Agile Coach in Practice** series, publ
 | 6 | Agility in Regulated Environments | [`ac-06-ambiente-regulado`](ac-06-ambiente-regulado) | Available |
 | 7 | Executive Coaching | [`ac-07-coaching-executivo`](ac-07-coaching-executivo) | Available |
 | 8 | Measuring the Transformation by Business Outcomes | [`ac-08-metricas-de-resultado`](ac-08-metricas-de-resultado) | Available |
-| 9 | The Coach and AI | `ac-09-coach-e-ia` | Coming soon |
+| 9 | The Coach and AI | [`ac-09-coach-e-ia`](ac-09-coach-e-ia) | Available |
 
 ## License
 This material is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may use, adapt and share it, including in paid work, as long as you give credit.
